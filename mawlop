@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Untuk Kamu 🤍</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #4a2c2a;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 500px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+        h1 {
+            margin-bottom: 10px;
+            font-size: 32px;
+        }
+        p {
+            font-size: 16px;
+            line-height: 1.8;
+        }
+        .heart {
+            font-size: 40px;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        footer {
+            margin-top: 25px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="heart">🤍</div>
+        <h1>Hai, Kamu</h1>
+        <p>
+            Aku nggak selalu pandai ngomong manis,<br>
+            tapi aku selalu serius soal perasaan.<br><br>
+            Di antara banyak hal yang ribut di kepala,<br>
+            kamu adalah satu-satunya yang bikin aku tenang.<br><br>
+            Kalau lelah, aku mau jadi tempat pulang.<br>
+            Kalau senang, aku mau jadi yang pertama kamu ingat.
+        </p>
+        <footer>
+            — dari aku, yang selalu mikirin kamu
+        </footer>
+    </div>
+</body>
+</html>
